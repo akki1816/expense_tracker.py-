@@ -1,0 +1,17 @@
+
+===== EXPENSE TRACKER =====
+
+CATEGORY-WISE SUMMARY
+
+Bills          ₹1650.00
+Education      ₹850.00
+Food           ₹1120.00
+Healthcare     ₹300.00
+Shopping       ₹1050.00
+Travel         ₹370.00
+
+MONTHLY SUMMARY: 2026-12
+
+Total spent: ₹5340.00
+Highest spending category: Bills (₹1650.00)
+Average spent per calendar day: ₹172.26
